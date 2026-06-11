@@ -1,0 +1,12 @@
+[submodule "Ludo"]
+	path = Ludo
+	url = https://github.com/SrinSS01/Ludo.git
+	branch = master
+[submodule "MyTestClient"]
+	path = MyTestClient
+	url = https://github.com/SrinSS01/MyTestClient.git
+	branch = master
+[submodule "forge-1.20.6-50.1.0-mdk"]
+	path = forge-1.20.6-50.1.0-mdk
+	url = https://github.com/SrinSS01/forge-1.20.6-50.1.0-mdk.git
+	branch = master
